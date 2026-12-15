@@ -15,7 +15,7 @@ from datetime import date
 
 from conteudo_guias import GUIAS
 
-BASE = "https://fernandooliveira12091-boop.github.io/direitocivileconsumidor"
+BASE = "https://consumidor.fernandooliveiraadvogado.com.br"
 HOJE = date.today().isoformat()
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 

@@ -54,4 +54,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://fernandooliveira12091-boop.github.io/direitocivileconsumidor/sitemap.xml
+Sitemap: https://consumidor.fernandooliveiraadvogado.com.br/sitemap.xml

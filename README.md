@@ -41,10 +41,8 @@ Todas as páginas têm dados estruturados (schema.org): `LegalService`/`Attorney
 1. Edite `ferramentas/conteudo_guias.py`.
 2. Rode `python3 ferramentas/gerar_guias.py`. Ele refaz os guias, o `sitemap.xml`, o `llms.txt` e o `llms-full.txt`.
 
-### Domínio próprio
+### Endereço
 
-O endereço está configurado como `https://fernandooliveira12091-boop.github.io/direitocivileconsumidor`. Ao usar um domínio próprio, troque `BASE` em `ferramentas/gerar_guias.py`, rode o gerador e substitua o endereço antigo no `index.html` e no `robots.txt`:
+O site fica em `https://consumidor.fernandooliveiraadvogado.com.br`, publicado pelo GitHub Pages (arquivo `CNAME`). É independente do site previdenciário: não há links nem arquivos compartilhados entre os dois.
 
-```
-grep -rl "fernandooliveira12091-boop.github.io/direitocivileconsumidor" . | xargs sed -i "s#https://fernandooliveira12091-boop.github.io/direitocivileconsumidor#https://SEUDOMINIO.com.br#g"
-```
+Para mudar o endereço, troque `BASE` em `ferramentas/gerar_guias.py`, rode o gerador e substitua o endereço no `index.html`, no `robots.txt` e no `CNAME`.
